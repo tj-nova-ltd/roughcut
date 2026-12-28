@@ -2,7 +2,7 @@
 
 <p align="center"><b>Turn a folder of AI-generated shots into a finished cut. roughcut trims every shot's wind-up and drift without cutting into a line, cuts picture and sound separately (J and L cuts), crossfades each shot's own sound, ducks your score under dialogue, masters to -14 LUFS, and checks the result frame by frame. ffmpeg is the only requirement.</b></p>
 
-<p align="center"><a href="https://github.com/tj-nova-labs/roughcut/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-labs/roughcut/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="https://pypi.org/project/roughcut/"><img src="https://img.shields.io/pypi/v/roughcut" alt="PyPI"></a></p>
+<p align="center"><a href="https://github.com/tj-nova-ltd/roughcut/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-ltd/roughcut/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="https://pypi.org/project/roughcut/"><img src="https://img.shields.io/pypi/v/roughcut" alt="PyPI"></a></p>
 
 <p align="center"><a href="#quick-start">Quick start</a> · <a href="#your-shots">Your shots</a> · <a href="#what-it-decides">What it decides</a> · <a href="#checks">Checks</a> · <a href="#how-it-compares">Compare</a> · <a href="#faq">FAQ</a> · <a href="README.zh-CN.md">中文</a></p>
 

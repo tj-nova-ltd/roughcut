@@ -2,7 +2,7 @@
 
 <p align="center"><b>把一堆 AI 生成的镜头剪成一部成片。roughcut 掐掉每个镜头的起势和尾部漂移但绝不切进台词，声画分开剪（J 剪、L 剪），每镜自己的现场音交叉淡化，配乐在对白时自动让开，母带做到 -14 LUFS，最后逐帧质检。只需要 ffmpeg。</b></p>
 
-<p align="center"><a href="https://github.com/tj-nova-labs/roughcut/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-labs/roughcut/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="https://pypi.org/project/roughcut/"><img src="https://img.shields.io/pypi/v/roughcut" alt="PyPI"></a></p>
+<p align="center"><a href="https://github.com/tj-nova-ltd/roughcut/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-ltd/roughcut/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="https://pypi.org/project/roughcut/"><img src="https://img.shields.io/pypi/v/roughcut" alt="PyPI"></a></p>
 
 <p align="center"><a href="README.md">English</a></p>
 

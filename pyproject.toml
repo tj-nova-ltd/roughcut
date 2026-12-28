@@ -27,9 +27,9 @@ color = ["numpy>=1.21"]
 all = ["silero-vad>=5", "torch", "faster-whisper>=1.0", "numpy>=1.21"]
 
 [project.urls]
-Homepage = "https://github.com/tj-nova-labs/roughcut"
-Source = "https://github.com/tj-nova-labs/roughcut"
-Issues = "https://github.com/tj-nova-labs/roughcut/issues"
+Homepage = "https://github.com/tj-nova-ltd/roughcut"
+Source = "https://github.com/tj-nova-ltd/roughcut"
+Issues = "https://github.com/tj-nova-ltd/roughcut/issues"
 
 [project.scripts]
 roughcut = "roughcut.cli:main"
